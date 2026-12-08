@@ -77,7 +77,7 @@ module.exports = async function handler(req, res) {
   const html = `
   <div style="font-family:Helvetica,Arial,sans-serif;max-width:620px;color:#0E2445">
     <p style="margin:0 0 4px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#AC935B">
-      New enquiry from group72insurance.com</p>
+      New inquiry from group72insurance.com</p>
     <h1 style="margin:0 0 18px;font-size:21px">${esc(name)}${
       body.company ? ' &middot; ' + esc(body.company) : ''
     }</h1>
@@ -90,7 +90,7 @@ module.exports = async function handler(req, res) {
     from: MAIL_FROM,
     to: to.split(',').map((s) => s.trim()).filter(Boolean),
     reply_to: email,
-    subject: `Website enquiry: ${name}${body.company ? ' (' + body.company + ')' : ''}`,
+    subject: `Website inquiry: ${name}${body.company ? ' (' + body.company + ')' : ''}`,
     html
   };
   if (MAIL_CC) payload.cc = MAIL_CC.split(',').map((s) => s.trim()).filter(Boolean);
